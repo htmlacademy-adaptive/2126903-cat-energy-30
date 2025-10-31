@@ -1,0 +1,32 @@
+/* GLOBAL */
+@import "./global/common.scss";
+@import "./global/mixins.scss";
+@import "./global/fonts.scss";
+@import "./global/visually-hidden.scss";
+
+
+/* BLOCKS */
+
+/* INDEX */
+@import "./blocks/button.scss";
+@import "./blocks/main-header.scss";
+@import "./blocks/main-container.scss";
+@import "./blocks/main-nav.scss";
+@import "./blocks/hero.scss";
+@import "./blocks/programs.scss";
+@import "./blocks/program-description.scss";
+@import "./blocks/living-example.scss";
+@import "./blocks/main-footer.scss";
+
+/* CATALOG */
+
+@import "./blocks/main-catalog.scss";
+@import "./blocks/card-container.scss";
+@import "./blocks/card.scss";
+@import "./blocks/additional-products.scss";
+@import "./blocks/present.scss";
+
+/* FORM */
+
+@import "./blocks/main-form.scss";
+@import "./blocks/form.scss";
